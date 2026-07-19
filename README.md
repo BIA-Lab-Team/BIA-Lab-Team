@@ -1,3 +1,5 @@
+<div align="center"><img src="banner.svg" alt="BIA Lab — Observe · Measure · Model · Design" width="100%"></div>
+
 # Biological Information Architecture Lab
 
 **Vanderbilt University** · [bia-lab-team.github.io](https://bia-lab-team.github.io/BIA_Lab_Website/)
