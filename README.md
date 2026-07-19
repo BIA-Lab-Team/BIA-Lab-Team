@@ -1,6 +1,6 @@
 # Biological Information Architecture Lab
-
 **Vanderbilt University** · [bia-lab-team.github.io](https://bia-lab-team.github.io/BIA_Lab_Website/)
+<div align="center"><img src="banner.svg" alt="BIA Lab — Observe · Measure · Model · Design" width="100%"></div>
 
 > We are building the science to make biological signaling **designable** — to move tissues from something we observe to something we can specify, predict, and engineer.
 
@@ -10,8 +10,6 @@
 ![tools](https://img.shields.io/badge/tools-6_open--source-3fa86a?style=flat-square)
 ![PyPI](https://img.shields.io/badge/PyPI-4_packages-0075ca?style=flat-square)
 [![Join Us](https://img.shields.io/badge/Join_Us-we're_hiring-e05c2a?style=flat-square)](https://bia-lab-team.github.io/BIA_Lab_Website/join.html)
-
-<div align="center"><img src="banner.svg" alt="BIA Lab — Observe · Measure · Model · Design" width="100%"></div>
 
 ---
 
