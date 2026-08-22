@@ -24,9 +24,6 @@ All tools are freely available and designed to compose — they share data struc
 | **SAM-SPOT** `PyPI` | Three-stage pipeline — video segmentation, SAM phenome computation, unsupervised clustering — for characterising dynamic cells and organoids in time-lapse imaging. Interpretable cross-experiment phenotype comparison. | [fyz11/SPOT](https://github.com/fyz11/SPOT) | [*Nat. Commun.* 2026](https://doi.org/10.1038/s41467-026-75505-8) |
 | **MOSES** | Superpixel optical-flow framework for quantifying collective motion phenotypes in time-lapse microscopy without single-cell tracking. Constructs motion meshes and extracts boundary and flow statistics. | [fyz11/MOSES](https://github.com/fyz11/MOSES) | [*eLife* 2019](https://elifesciences.org/articles/40162) |
 | **u-Unwrap** `PyPI` | Maps 2D cell shapes to canonical disk and rectangular coordinate systems via conformal, equiareal, and equidistant parameterisation. Enables spatiotemporal registration and ML-ready representations of membrane signals. | [DanuserLab/u-unwrap](https://github.com/DanuserLab/u-unwrap) | [OpenReview](https://openreview.net/forum?id=jUmTewPzII) |
-| **u-infotrace** | Multiscale pixel-to-pixel spatiotemporal information flow analysis using formal causal measures. Complements optical flow with information-theoretic signal propagation; applicable across developmental biology and collective migration. | [DanuserLab/u-infotrace](https://github.com/DanuserLab/u-infotrace) | [OpenReview](https://openreview.net/forum?id=4P0qQrU_SlN) |
-| **v-InfoTrace** `PyPI` | Successor to u-infotrace, extended with multichannel (cross-channel, confound-aware) causal flow and a 3D+time generalisation of the full pipeline; provides five interchangeable causal measures (DDC, LK flow, correlation, PCCA, GC). | [BIA-Lab-Team/v-InfoTrace](https://github.com/BIA-Lab-Team/v-InfoTrace) | *Forthcoming* |
-| **v-TimeLKFlow** `PyPI` | Time-varying, multivariate Liang–Kleeman information flow via Kalman-filter estimation — tracks directed causal-flow strength between time series as a continuous, time-indexed estimate rather than a single static verdict. | [BIA-Lab-Team/v-TimeLKFlow](https://github.com/BIA-Lab-Team/v-TimeLKFlow) | *Forthcoming* |
 
 ### Group 2 · 3D Cell Imaging & Segmentation
 
@@ -36,6 +33,14 @@ All tools are freely available and designed to compose — they share data struc
 | **u-protrude3D** `PyPI` | Detects and labels individual protrusions (blebs, filopodia, microvilli, lamellipodia) on triangulated cell surface meshes by inferring an optimal basal reference surface via conformalized mean curvature flow. Benchmarks against ground truth and volumises surface labels into 3D voxel volumes. | [DanuserLab/u-protrude3D](https://github.com/DanuserLab/u-protrude3D) | *Forthcoming* |
 | **u-Unwrap3D** `PyPI` | Transforms 3D cell surface meshes into canonical representations — topographic maps, spherical parameterisations, unfolded 2D images — via conformalized mean curvature flow. Quantitative analysis of 3D membrane-associated signals. | [DanuserLab/u-unwrap3D](https://github.com/DanuserLab/u-unwrap3D) | [bioRxiv 2023](https://www.biorxiv.org/content/10.1101/2023.04.12.536640) |
 
+### Group 3 · Information Flow Analysis
+
+| Tool | Description | Repo | Paper |
+|------|-------------|------|-------|
+| **u-infotrace** | Multiscale pixel-to-pixel spatiotemporal information flow analysis using formal causal measures. Complements optical flow with information-theoretic signal propagation; applicable across developmental biology and collective migration. | [DanuserLab/u-infotrace](https://github.com/DanuserLab/u-infotrace) | [OpenReview](https://openreview.net/forum?id=4P0qQrU_SlN) |
+| **v-InfoTrace** `PyPI` | Successor to u-infotrace, extended with multichannel (cross-channel, confound-aware) causal flow and a 3D+time generalisation of the full pipeline; provides five interchangeable causal measures (DDC, LK flow, correlation, PCCA, GC). | [BIA-Lab-Team/v-InfoTrace](https://github.com/BIA-Lab-Team/v-InfoTrace) | *Forthcoming* |
+| **v-TimeLKFlow** `PyPI` | Time-varying, multivariate Liang–Kleeman information flow via Kalman-filter estimation — tracks directed causal-flow strength between time series as a continuous, time-indexed estimate rather than a single static verdict. | [BIA-Lab-Team/v-TimeLKFlow](https://github.com/BIA-Lab-Team/v-TimeLKFlow) | *Forthcoming* |
+
 ### Quick install
 
 ```bash
@@ -43,14 +48,16 @@ All tools are freely available and designed to compose — they share data struc
 pip install SAM-SPOT           # SAM-SPOT (2D/3D phenotyping)
 pip install u-Unwrap            # u-Unwrap (2D shape normalisation)
 pip install git+https://github.com/fyz11/MOSES.git
-pip install git+https://github.com/DanuserLab/u-infotrace.git
-pip install v-InfoTrace         # v-InfoTrace (multichannel/3D causal information flow)
-pip install v-TimeLKFlow        # v-TimeLKFlow (time-varying causal information flow)
 
 # Group 2 — 3D imaging & segmentation
 pip install u-Segment3D         # u-segment3D (3D consensus segmentation)
 pip install u-Protrude3D        # u-protrude3D (3D protrusion detection & volumisation)
 pip install u-Unwrap3D          # u-Unwrap3D (3D surface parameterisation)
+
+# Group 3 — information flow analysis
+pip install git+https://github.com/DanuserLab/u-infotrace.git
+pip install v-InfoTrace         # v-InfoTrace (multichannel/3D causal information flow)
+pip install v-TimeLKFlow        # v-TimeLKFlow (time-varying causal information flow)
 ```
 
 ---
