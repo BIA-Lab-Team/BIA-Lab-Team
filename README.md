@@ -7,8 +7,8 @@
 ![papers](https://img.shields.io/badge/papers-~45_publications-4878be?style=flat-square)
 ![h-index](https://img.shields.io/badge/h--index-20-4878be?style=flat-square)
 ![patents](https://img.shields.io/badge/patents-2_granted_%C2%B7_1_pending-7b65b2?style=flat-square)
-![tools](https://img.shields.io/badge/tools-7_open--source-3fa86a?style=flat-square)
-![PyPI](https://img.shields.io/badge/PyPI-5_packages-0075ca?style=flat-square)
+![tools](https://img.shields.io/badge/tools-9_open--source-3fa86a?style=flat-square)
+![PyPI](https://img.shields.io/badge/PyPI-7_packages-0075ca?style=flat-square)
 [![Join Us](https://img.shields.io/badge/Join_Us-we're_hiring-e05c2a?style=flat-square)](https://bia-lab-team.github.io/BIA_Lab_Website/join.html)
 
 ---
@@ -25,6 +25,8 @@ All tools are freely available and designed to compose — they share data struc
 | **MOSES** | Superpixel optical-flow framework for quantifying collective motion phenotypes in time-lapse microscopy without single-cell tracking. Constructs motion meshes and extracts boundary and flow statistics. | [fyz11/MOSES](https://github.com/fyz11/MOSES) | [*eLife* 2019](https://elifesciences.org/articles/40162) |
 | **u-Unwrap** `PyPI` | Maps 2D cell shapes to canonical disk and rectangular coordinate systems via conformal, equiareal, and equidistant parameterisation. Enables spatiotemporal registration and ML-ready representations of membrane signals. | [DanuserLab/u-unwrap](https://github.com/DanuserLab/u-unwrap) | [OpenReview](https://openreview.net/forum?id=jUmTewPzII) |
 | **u-infotrace** | Multiscale pixel-to-pixel spatiotemporal information flow analysis using formal causal measures. Complements optical flow with information-theoretic signal propagation; applicable across developmental biology and collective migration. | [DanuserLab/u-infotrace](https://github.com/DanuserLab/u-infotrace) | [OpenReview](https://openreview.net/forum?id=4P0qQrU_SlN) |
+| **v-InfoTrace** `PyPI` | Successor to u-infotrace, extended with multichannel (cross-channel, confound-aware) causal flow and a 3D+time generalisation of the full pipeline; provides five interchangeable causal measures (DDC, LK flow, correlation, PCCA, GC). | [BIA-Lab-Team/v-InfoTrace](https://github.com/BIA-Lab-Team/v-InfoTrace) | *Forthcoming* |
+| **v-TimeLKFlow** `PyPI` | Time-varying, multivariate Liang–Kleeman information flow via Kalman-filter estimation — tracks directed causal-flow strength between time series as a continuous, time-indexed estimate rather than a single static verdict. | [BIA-Lab-Team/v-TimeLKFlow](https://github.com/BIA-Lab-Team/v-TimeLKFlow) | *Forthcoming* |
 
 ### Group 2 · 3D Cell Imaging & Segmentation
 
@@ -42,6 +44,8 @@ pip install SAM-SPOT           # SAM-SPOT (2D/3D phenotyping)
 pip install u-Unwrap            # u-Unwrap (2D shape normalisation)
 pip install git+https://github.com/fyz11/MOSES.git
 pip install git+https://github.com/DanuserLab/u-infotrace.git
+pip install v-InfoTrace         # v-InfoTrace (multichannel/3D causal information flow)
+pip install v-TimeLKFlow        # v-TimeLKFlow (time-varying causal information flow)
 
 # Group 2 — 3D imaging & segmentation
 pip install u-Segment3D         # u-segment3D (3D consensus segmentation)
