@@ -8,7 +8,7 @@
 ![h-index](https://img.shields.io/badge/h--index-20-4878be?style=flat-square)
 ![patents](https://img.shields.io/badge/patents-2_granted_%C2%B7_1_pending-7b65b2?style=flat-square)
 ![tools](https://img.shields.io/badge/tools-9_open--source-3fa86a?style=flat-square)
-![PyPI](https://img.shields.io/badge/PyPI-7_packages-0075ca?style=flat-square)
+![PyPI](https://img.shields.io/badge/PyPI-8_packages-0075ca?style=flat-square)
 [![Join Us](https://img.shields.io/badge/Join_Us-we're_hiring-e05c2a?style=flat-square)](https://bia-lab-team.github.io/BIA_Lab_Website/join.html)
 
 ---
@@ -22,7 +22,7 @@ All tools are freely available and designed to compose — they share data struc
 | Tool | Description | Repo | Paper |
 |------|-------------|------|-------|
 | **SAM-SPOT** `PyPI` | Three-stage pipeline — video segmentation, SAM phenome computation, unsupervised clustering — for characterising dynamic cells and organoids in time-lapse imaging. Interpretable cross-experiment phenotype comparison. | [fyz11/SPOT](https://github.com/fyz11/SPOT) | [*Nat. Commun.* 2026](https://doi.org/10.1038/s41467-026-75505-8) |
-| **MOSES** | Superpixel optical-flow framework for quantifying collective motion phenotypes in time-lapse microscopy without single-cell tracking. Constructs motion meshes and extracts boundary and flow statistics. | [fyz11/MOSES](https://github.com/fyz11/MOSES) | [*eLife* 2019](https://elifesciences.org/articles/40162) |
+| **MOSES** `PyPI` | Superpixel optical-flow framework for quantifying collective motion phenotypes in time-lapse microscopy without single-cell tracking. Constructs motion meshes and extracts boundary and flow statistics. | [BIA-Lab-Team/MOSES](https://github.com/BIA-Lab-Team/MOSES) | [*eLife* 2019](https://elifesciences.org/articles/40162) |
 | **u-Unwrap** `PyPI` | Maps 2D cell shapes to canonical disk and rectangular coordinate systems via conformal, equiareal, and equidistant parameterisation. Enables spatiotemporal registration and ML-ready representations of membrane signals. | [DanuserLab/u-unwrap](https://github.com/DanuserLab/u-unwrap) | [OpenReview](https://openreview.net/forum?id=jUmTewPzII) |
 
 ### Group 2 · 3D Cell Imaging & Segmentation
@@ -47,7 +47,7 @@ All tools are freely available and designed to compose — they share data struc
 # Group 1 — cell phenomics & motion
 pip install SAM-SPOT           # SAM-SPOT (2D/3D phenotyping)
 pip install u-Unwrap            # u-Unwrap (2D shape normalisation)
-pip install git+https://github.com/fyz11/MOSES.git
+pip install v-MOSES             # MOSES (collective motion phenotyping)
 
 # Group 2 — 3D imaging & segmentation
 pip install u-Segment3D         # u-segment3D (3D consensus segmentation)
